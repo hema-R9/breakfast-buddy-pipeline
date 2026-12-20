@@ -1,0 +1,13 @@
+# Exported and cleaned data: contains real customer names, phones, addresses
+raw/
+clean/
+analysis/
+
+# Firebase service account key
+key.json
+*serviceAccountKey*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
